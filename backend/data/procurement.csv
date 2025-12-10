@@ -1,0 +1,7 @@
+order_id,category,supplier_id,order_date,quantity,bid_price,delivery_days,reliability_score,risk_score,historical_saving
+O-1001,industrial,SUP-001,2024-01-15,100,120.5,7,0.8,0.2,0.05
+O-1002,industrial,SUP-002,2024-01-20,150,125.0,9,0.6,0.3,0.03
+O-1003,industrial,SUP-001,2024-02-10,200,118.0,6,0.82,0.18,0.06
+O-1004,industrial,SUP-002,2024-03-05,120,130.0,10,0.59,0.35,0.02
+O-1005,office,SUP-001,2024-01-10,50,20.0,3,0.8,0.2,0.04
+O-1006,office,SUP-002,2024-02-12,60,19.5,4,0.6,0.3,0.03

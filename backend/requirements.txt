@@ -1,0 +1,13 @@
+Django>=4.2
+djangorestframework
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+prophet
+celery[redis]
+python-dotenv
+gunicorn
+dj-database-url

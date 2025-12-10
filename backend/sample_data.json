@@ -1,0 +1,24 @@
+[
+  {
+    "model": "apps.core.supplier",
+    "pk": 1,
+    "fields": {
+      "supplier_id": "SUP-001",
+      "name": "ACME Supplies",
+      "region": "North",
+      "reliability_score": 0.8,
+      "risk_score": 0.2
+    }
+  },
+  {
+    "model": "apps.core.supplier",
+    "pk": 2,
+    "fields": {
+      "supplier_id": "SUP-002",
+      "name": "Global Parts Co",
+      "region": "West",
+      "reliability_score": 0.6,
+      "risk_score": 0.3
+    }
+  }
+]
